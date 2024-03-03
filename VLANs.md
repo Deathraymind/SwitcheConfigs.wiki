@@ -40,11 +40,7 @@ switchport access vlan 10
 no shutdown
 ```
 
-For multiple VLANs on a single interface:
 
-```
-switchport access vlan 10, 20, 30
-```
 
 ---
 
