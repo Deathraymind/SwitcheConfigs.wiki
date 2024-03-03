@@ -14,7 +14,7 @@ show ip interfaces brief
 
 **Configuring Trunk Ports on Cisco:**
 
-Trunk ports are crucial for connecting switches, access points (APs), or routers to switches. Follow these steps to configure a trunk port:
+Trunk ports are crucial for connecting access points (APs), or routers to switches. Follow these steps to configure a trunk port:
 
 ```
 enable
